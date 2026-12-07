@@ -1,16 +1,17 @@
-## Hi there 👋
+# Aleksandr Kornilov
 
-<!--
-**AleksKornilov07/AleksKornilov07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in machine learning, mathematical optimization, and cooperative learning under resource constraints.
 
-Here are some ideas to get you started:
+## Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Finalist, MTS True Tech Cup, algorithmic track — final pending as of December 2026.
+- Python and data engineering coursework, with work reviewed through GitHub pull requests.
+
+## Selected work
+
+- [Data pipeline and analytics dashboard](https://github.com/AleksKornilov07/se-toolkit-lab-5): coursework fork for a Learning Management Service. Review the [analytics endpoints PR](https://github.com/AleksKornilov07/se-toolkit-lab-5/pull/4) and [dashboard PR](https://github.com/AleksKornilov07/se-toolkit-lab-5/pull/6).
+- [Kaggle](https://www.kaggle.com/akph07): my machine learning workspace. Current experiments include weather image classification with PyTorch; the notebooks are still drafts.
+
+## Research interests
+
+I want to understand when extra computation or communication improves learning enough to justify its cost. My next goal is a reproducible study with explicit budgets, strong baselines, multiple random seeds, and an honest account of negative results.
