@@ -1,22 +1,30 @@
 # Aleksandr Kornilov
 
-I am interested in machine learning, mathematical optimization, and cooperative learning under resource constraints. I contribute to team projects as well as my own repositories.
+I work on team software projects and am interested in machine learning, mathematical optimization, and cooperative learning under resource constraints.
 
 ## Selected work
 
-### Shared-scooter rebalancing and routing — team project
+### StreamDesk — primary project
 
-[Project repository](https://github.com/velvetlayering/itaihackathon) · [My merged contribution](https://github.com/velvetlayering/itaihackathon/pull/8)
+[Team repository — private](https://github.com/swp-team-34/streamdesk)
 
-The team planner assigns scooter pickups and deliveries to vans on road graphs with closures. My contribution extended the optimization module for benchmark v2 with parallel simulated annealing restarts, whole-job exchanges between vans, and an equal-time comparison of simulated annealing and Tabu Search. Returned plans are checked with the benchmark evaluator.
+A shared workspace for a streaming studio: tasks, calendar, equipment, projects, and a dashboard. This is my main team software project. My documented contributions include development-process and architecture documentation, customer-feedback tracking, roadmap and sprint coordination, and documentation publishing workflows.
 
-This is a team project; the linked pull request identifies my contribution. Project benchmark results describe the complete team system.
+### Business news analytics — Alfa-Bank hackathon case
 
-### Weather image classification — ongoing experiments
+[Team repository — private](https://github.com/kkonstantin08/hackathon-alfa)
 
-[Kaggle profile](https://www.kaggle.com/akph07)
+A team prototype for the Alfa Future hackathon case on news analytics for business decisions. I contributed company-profile handling and worked on explainable personalization, deterministic news ranking, and evaluation tooling. The repository includes work at different review stages; these contributions should not be read as a claim that every proposed change is merged.
 
-PyTorch experiments with ConvNeXt Tiny, three-fold cross-validation, EMA, and test-time augmentation. The notebooks are currently drafts; validation results are not presented as a verified competition score.
+### Shared-scooter rebalancing and routing
+
+[Team repository](https://github.com/velvetlayering/itaihackathon) · [My merged contribution](https://github.com/velvetlayering/itaihackathon/pull/8)
+
+I extended the optimization module for benchmark v2 with parallel simulated annealing restarts, whole-job exchanges between vans, and an equal-time comparison of simulated annealing and Tabu Search. Project benchmark results describe the complete team system.
+
+## Machine learning experiments
+
+[Kaggle](https://www.kaggle.com/akph07): weather image classification with PyTorch, ConvNeXt Tiny, three-fold cross-validation, EMA, and test-time augmentation. The notebooks are currently drafts.
 
 ## Background
 
@@ -24,4 +32,4 @@ PyTorch experiments with ConvNeXt Tiny, three-fold cross-validation, EMA, and te
 
 ## Research interests
 
-I want to understand when extra computation or communication improves learning enough to justify its cost. I am interested in reproducible experiments with explicit budgets, strong baselines, multiple random seeds, and an honest account of negative results.
+When does extra computation or communication improve learning enough to justify its cost? I am interested in reproducible experiments with explicit budgets, strong baselines, multiple random seeds, and an honest account of negative results.
