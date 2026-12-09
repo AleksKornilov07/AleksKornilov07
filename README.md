@@ -10,6 +10,14 @@ I work on team software projects and am interested in machine learning, mathemat
 
 A shared workspace for a streaming studio: tasks, calendar, equipment, projects, and a dashboard. This is my main team software project. My documented contributions include development-process and architecture documentation, customer-feedback tracking, roadmap and sprint coordination, and documentation publishing workflows.
 
+### LoadCheck — Pochtatech computer vision hackathon
+
+[Team project — private GitLab](https://git.codenrock.com/codenrock/khakaton-postcode-challenge-ot-pochtatekha/gruppa-zdorovya/zagruzka-transporta-po-foto) · [Integrated release — private GitHub](https://github.com/AleksKornilov07/loadcheck)
+
+A team prototype estimating truck cargo load from a photograph. My contributions include the XML/multipart API, SQLAlchemy persistence and migrations, photo storage, deduplication, shipment history, error handling, API tests, and release integration with the web interface and ONNX runtime.
+
+The team's ML experiments include DINOv2 fine-tuning, grouped cross-validation and a negative result for segmentation-based features. The fine-tuned DINOv2-L recorded a five-fold MAE of 5.743 percentage points; the published v0.1 quick-start model uses DINOv2 embeddings and Ridge. The integrated release passed Linux tests, container startup checks and a smoke test with real published weights.
+
 ### Business news analytics — Alfa-Bank hackathon case
 
 [Team repository — private](https://github.com/kkonstantin08/hackathon-alfa)
