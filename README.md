@@ -24,6 +24,10 @@ The team's ML experiments include DINOv2 fine-tuning, grouped cross-validation a
 
 A team prototype for the Alfa Future hackathon case on news analytics for business decisions. I contributed company-profile handling and worked on explainable personalization, deterministic news ranking, and evaluation tooling. The repository includes work at different review stages; these contributions should not be read as a claim that every proposed change is merged.
 
+[Offline demo and run instructions](https://github.com/kkonstantin08/hackathon-alfa/blob/test/portfolio-integration/docs/DEMO.md) · [Integration PR #68](https://github.com/kkonstantin08/hackathon-alfa/pull/68)
+
+The integrated demo runs without API keys and explicitly labels synthetic inputs and mock-generated analysis. Its Linux CI and browser flow are verified; merging into the team's main branch awaits independent review.
+
 ### Shared-scooter rebalancing and routing
 
 [Team repository](https://github.com/velvetlayering/itaihackathon) · [My merged contribution](https://github.com/velvetlayering/itaihackathon/pull/8)
